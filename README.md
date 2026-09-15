@@ -8085,6 +8085,8 @@ _Blockchains designed to facilitate the exchange of data and payment information
 - [**Best-of lists**](https://best-of.org): Discover other best-of lists with awesome open-source projects on all kinds of topics.
 - [**CoinGecko**](https://coingecko.com): World’s largest independent crypto data aggregator.
 - [**CoinMarketCap**](https://coinmarketcap.com): World's most-referenced price-tracking website for cryptoassets.
+- [HostDeFi](https://hostdefi.com) - Free token-safety scanner for Solana and EVM tokens: A+–F grades from on-chain checks, keyless REST API, hosted MCP server.
+
 
 ## Contribution
 
