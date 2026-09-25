@@ -18330,3 +18330,9 @@ projects:
   - name: ExzoCoin
     github_id: ExzoNetwork/ExzoCoin
     group_id: exzo
+  - name: RustChain
+    github_id: Scottcjn/Rustchain
+    homepage: https://rustchain.org
+    description: Experimental layer-1 chain with Proof-of-Antiquity consensus. Hardware
+      fingerprint attestation verifies real vintage and exotic machines (PowerPC, SPARC,
+      68K, POWER8), which carry more weight in consensus.
